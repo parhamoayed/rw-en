@@ -1,0 +1,233 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+    padding: 25px;
+}
+
+main {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #172554;
+    letter-spacing: -1px;
+}
+
+.naghsh {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 5px 12px;
+    background: #dbeafe;
+    color: #2563eb;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.tarjome {
+    margin-top: 12px;
+    margin-bottom: 22px;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    color: #64748b;
+}
+
+/* Audio Player */
+
+audio {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 25px;
+    border-radius: 30px;
+    accent-color: #2563eb;
+    filter: drop-shadow(0 3px 6px rgba(37, 99, 235, 0.12));
+}
+
+audio::-webkit-media-controls-panel {
+    background-color: #eff6ff;
+}
+
+audio::-webkit-media-controls-play-button {
+    background-color: #bfdbfe;
+    border-radius: 50%;
+}
+
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display {
+    color: #1e40af;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+}
+
+/* Examples */
+
+.m1-english,
+.m2-english,
+.m3-english {
+    margin-top: 12px;
+    padding: 14px;
+    background: #f8fafc;
+    border-left: 4px solid #3b82f6;
+    border-radius: 8px;
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.m1-persian,
+.m2-persian,
+.m3-persian {
+    margin: 5px 0 15px;
+    padding-left: 14px;
+    font-family: 'Vazirmatn', sans-serif;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.describe {
+    margin-top: 25px;
+    padding: 18px;
+    background: #eff6ff;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    color: #1e40af;
+    font-family: 'Vazirmatn', sans-serif;
+    font-size: 13px;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    main {
+        padding: 25px 20px;
+        margin-top: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+
+/* Firefox Audio Player */
+
+audio {
+    display: block;
+    width: 100%;
+    height: 54px;
+    margin-bottom: 25px;
+
+    border: 1px solid #dbeafe;
+    border-radius: 30px;
+
+    background: #eff6ff;
+    accent-color: #2563eb;
+
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+}
+
+/* Change Word Button */
+
+button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px 20px;
+
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 12px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.2);
+
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+button:active {
+    transform: scale(0.98);
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.2);
+}
+
+button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+audio {
+    width: 100%;
+    height: 55px;
+    margin: 20px 0;
+    border-radius: 30px;
+    accent-color: #2563eb;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+}
+
+.player {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 15px;
+}
+
+.player button {
+    width: 45px;
+    height: 45px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.player input {
+    flex: 1;
+    accent-color: #2563eb;
+    cursor: pointer;
+}

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Vocabulary</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet"
+    href="https://pyscript.net/releases/2025.11.1/core.css">
+    <!-- فایل JavaScript مربوط به PyScript -->
+    <script type="module"
+    src="https://pyscript.net/releases/2025.11.1/core.js"></script>
+
+</head>
+<body>
+    <main>
+        <h1 style="display: inline;"></h1>
+        <span class="naghsh"></span>
+
+        <p class="tarjome"></p>
+
+        <div class="player">
+    <audio id="audio" src="audio/beautiful.mp3"></audio>
+    <button onclick="playAudio()" id="btn">▶</button>
+    <input type="range" id="seek" value="0">
+</div>
+
+        <p class="m1-english"></p>
+        <p class="m1-persian"></p>
+
+        <p class="m2-english"></p>
+        <p class="m2-persian"></p>
+
+        <p class="m3-english"></p>
+        <p class="m3-persian"></p>
+
+        <p class="describe"></p>
+       <button py-click="click1">change word</button>
+      <py-config>
+    [[fetch]]
+    files = ["./english_words.json"]
+</py-config>
+
+         <script type="py" src="./main.py"></script>
+       <script src="app.js"></script>
+     
+
+        </script>
+    </main>
+</body>
+</html>
