@@ -231,3 +231,207 @@ audio {
     accent-color: #2563eb;
     cursor: pointer;
 }
+
+/* تنظیمات پایه */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #202432;
+    min-height: 100vh;
+    padding: clamp(12px, 3vw, 40px);
+}
+
+/* کارت اصلی */
+main {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: clamp(18px, 4vw, 45px);
+    background: white;
+    border-radius: clamp(14px, 2vw, 25px);
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+    overflow-wrap: anywhere;
+}
+
+/* عنوان کلمه */
+h1 {
+    display: inline;
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 800;
+    color: #202b45;
+}
+
+/* نقش دستوری */
+.naghsh {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #e8efff;
+    color: #315edb;
+    font-size: clamp(12px, 2vw, 15px);
+}
+
+/* ترجمه */
+.tarjome {
+    margin-top: 18px;
+    margin-bottom: 25px;
+    font-size: clamp(17px, 3vw, 23px);
+    line-height: 1.8;
+    color: #4a5263;
+}
+
+/* پخش‌کننده صوت */
+.player {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin: 25px 0;
+}
+
+#btn {
+    flex-shrink: 0;
+    width: clamp(42px, 8vw, 55px);
+    height: clamp(42px, 8vw, 55px);
+    border: none;
+    border-radius: 50%;
+    background: #4169e1;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#seek {
+    width: 100%;
+    min-width: 0;
+    cursor: pointer;
+    accent-color: #4169e1;
+}
+
+/* مثال‌های انگلیسی */
+.m1-english,
+.m2-english,
+.m3-english {
+    margin-top: 22px;
+    font-size: clamp(15px, 2.5vw, 19px);
+    font-weight: 600;
+    line-height: 1.8;
+    color: #202b45;
+    overflow-wrap: anywhere;
+}
+
+/* ترجمه مثال‌ها */
+.m1-persian,
+.m2-persian,
+.m3-persian {
+    margin-top: 7px;
+    margin-bottom: 18px;
+    font-size: clamp(14px, 2.3vw, 17px);
+    line-height: 2;
+    color: #737b8c;
+}
+
+/* توضیحات */
+.describe {
+    margin-top: 28px;
+    padding: clamp(12px, 3vw, 22px);
+    background: #f5f7fc;
+    border-radius: 12px;
+    font-size: clamp(14px, 2.3vw, 17px);
+    line-height: 2;
+    color: #515b70;
+}
+
+/* دکمه تغییر کلمه */
+button[py-click] {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 25px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #4169e1;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button[py-click]:hover {
+    background: #294fbd;
+}
+
+/* گوشی‌های خیلی کوچک */
+@media (max-width: 360px) {
+    body {
+        padding: 8px;
+    }
+
+    main {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .player {
+        gap: 8px;
+    }
+
+    .naghsh {
+        margin-left: 5px;
+        padding: 5px 8px;
+    }
+}
+
+/* گوشی‌های معمولی */
+@media (min-width: 361px) and (max-width: 480px) {
+    main {
+        padding: 20px;
+    }
+}
+
+/* گوشی‌های بزرگ */
+@media (min-width: 481px) and (max-width: 767px) {
+    main {
+        max-width: 650px;
+        padding: 28px;
+    }
+}
+
+/* تبلت */
+@media (min-width: 768px) and (max-width: 1024px) {
+    main {
+        max-width: 800px;
+        padding: 35px;
+    }
+}
+
+/* لپ‌تاپ و نمایشگرهای بزرگ */
+@media (min-width: 1025px) {
+    main {
+        max-width: 850px;
+    }
+}
+
+/* نمایشگرهای بسیار بزرگ */
+@media (min-width: 1600px) {
+    main {
+        max-width: 950px;
+        padding: 50px;
+    }
+}
+
+/* جلوگیری از بیرون‌زدگی عناصر */
+img,
+audio,
+video {
+    max-width: 100%;
+}
