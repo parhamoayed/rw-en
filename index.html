@@ -8,20 +8,21 @@
     <link rel="stylesheet" href="style.css">
       <link rel="stylesheet"
     href="https://pyscript.net/releases/2025.11.1/core.css">
-    <!-- فایل JavaScript مربوط به PyScript -->
+   
     <script type="module"
     src="https://pyscript.net/releases/2025.11.1/core.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
 </head>
 <body>
     <main>
-        <h1 style="display: inline;"></h1>
+        <h1 style="display: inline;" class="s"></h1>
         <span class="naghsh"></span>
 
         <p class="tarjome" style="direction: rtl;" ></p>
 
         <div class="player">
-    <audio id="audio" src="audio/beautiful.mp3"></audio>
+    <audio id="audio"></audio>
     <button onclick="playAudio()" id="btn">▶</button>
     <input type="range" id="seek" value="0">
 </div>
@@ -37,6 +38,7 @@
 
         <p class="describe" style="direction: rtl;"></p>
        <button py-click="click1">change word</button>
+        <button onclick="s()">take photo</button>
       <py-config>
     [[fetch]]
     files = ["./english_words.json"]
@@ -44,7 +46,7 @@
 
          <script type="py" src="./main.py"></script>
        <script src="app.js"></script>
-     
+        <script src="screenshot.js"></script>
 
         </script>
     </main>
